@@ -1,30 +1,48 @@
 {
   "products": [
     {
-      "id": "pmxdt5voa",
+      "name": "chaussons louis vuitton",
+      "price": 50,
+      "old": null,
+      "cat": "classique",
+      "sizes": "42",
+      "photo": "/photos/open1720139835-252808396-1ac10000019d08d004930a8115c2_1920_1920.webp",
+      "gallery": [
+        "/photos/img_4135.webp",
+        "/photos/img_4133.webp",
+        "/photos/img_4134.webp"
+      ],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
       "name": "bonnet arcteryx",
-      "price": 35,
+      "price": 30,
       "old": null,
       "cat": "classique",
       "sizes": "",
       "photo": "/photos/pmxdt5voa-mxduij6c.jpg",
       "gallery": [],
       "out": false,
+      "id": "pmxdt5voa",
       "kind": "tee",
       "color": "#f6efe6",
       "bg": "#ffd76e",
       "sample": false
     },
     {
-      "id": "pmxdswc0p",
       "name": "t-shirt the kooples",
-      "price": 40,
+      "price": 35,
       "old": null,
       "cat": "classique",
       "sizes": "M",
       "photo": "/photos/pmxdswc0p-mxdsx2wd.jpg",
       "gallery": [],
       "out": false,
+      "id": "pmxdswc0p",
       "kind": "tee",
       "color": "#f6efe6",
       "bg": "#14201f",
@@ -145,18 +163,7 @@
       "titre": "Ils en parlent",
       "texte": "Les vrais messages des clients, sur vinted et snap. envoyer nous un avis il serra poster la ;)"
     },
-    "bas": {
-      "generique1role": "Une boutique",
-      "generique1nom": "tu peux aussi utiliser notre site pour vendre tes vêtemens ! on prend une part qu'on négocie",
-      "generique2role": "Nouveautés",
-      "generique2nom": "OZEN",
-      "generique3role": "Pièces rares et du moment",
-      "generique3nom": "c'est chez nous",
-      "generique4role": "qui repars gagnant ?",
-      "generique4nom": "toi et moi",
-      "copyright": "© 2026 OZEN SHOP",
-      "mentions": "Éditeur : OZEN SHOP, entreprise individuelle (micro-entreprise). Responsable de la publication : à compléter. SIREN : à compléter. Adresse : à compléter. Hébergeur : à compléter. Conditions générales de vente : à compléter avant toute vente. Ce site ne dépose aucun cookie."
-    }
+    "bas": null
   },
   "settings": {
     "discord": "",
