@@ -1,6 +1,48 @@
 {
   "products": [
     {
+      "name": "prime video 1 ans",
+      "price": 20,
+      "old": null,
+      "cat": "classique",
+      "sizes": "",
+      "photo": "/photos/1c3cdf00-a435-4f69-b3b4-27eb73e91c96.webp",
+      "gallery": [],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
+      "name": "Netflix 1 ans",
+      "price": 20,
+      "old": null,
+      "cat": "classique",
+      "sizes": "",
+      "photo": "/photos/b55738d6-5b64-4b97-8d69-dc4bd91d1764.webp",
+      "gallery": [],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
+      "name": "spotify 1 ans",
+      "price": 20,
+      "old": null,
+      "cat": "classique",
+      "sizes": "",
+      "photo": "/photos/df08cb70-c1e7-4dfb-bc91-fa2158c8a9cf.webp",
+      "gallery": [],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
       "name": "TN bleu et rouge",
       "price": 35,
       "old": null,
