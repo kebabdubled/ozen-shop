@@ -1,0 +1,165 @@
+{
+  "products": [
+    {
+      "id": "pmxdt5voa",
+      "name": "bonnet arcteryx",
+      "price": 35,
+      "old": null,
+      "cat": "classique",
+      "sizes": "",
+      "photo": "/photos/pmxdt5voa-mxduij6c.jpg",
+      "gallery": [],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#ffd76e",
+      "sample": false
+    },
+    {
+      "id": "pmxdswc0p",
+      "name": "t-shirt the kooples",
+      "price": 40,
+      "old": null,
+      "cat": "classique",
+      "sizes": "M",
+      "photo": "/photos/pmxdswc0p-mxdsx2wd.jpg",
+      "gallery": [],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#14201f",
+      "sample": false
+    }
+  ],
+  "reviews": [
+    {
+      "kind": "note",
+      "name": "smkr55",
+      "text": "Tout est niquel comme toujours ⭐⭐⭐⭐⭐",
+      "rating": 5
+    },
+    {
+      "kind": "message",
+      "name": "N.osko 🛜",
+      "text": "Elle est pile à ma taille elle et kr wlh t bon 🔥",
+      "rating": 5
+    },
+    {
+      "kind": "note",
+      "name": "elbousitodelavega",
+      "text": "Je recommande fortement personne très agréable bonne communication et envoie de colis rapide je vous le conseil 😎",
+      "rating": 5
+    },
+    {
+      "kind": "note",
+      "name": "gaetan_s29",
+      "text": "Colis reçu rapide bien bien emballé parfait 👍🏼",
+      "rating": 5
+    },
+    {
+      "kind": "message",
+      "name": "Lcn_.30k 🙊🙉🙈",
+      "text": "wee mon sang ster la qualiter\njamais vue sa",
+      "rating": 5
+    },
+    {
+      "kind": "note",
+      "name": "samuel_9106",
+      "text": "Personne respectueuse, sérieuse ✅",
+      "rating": 5
+    },
+    {
+      "kind": "message",
+      "name": "Kylian_bst30",
+      "text": "C bz mon s tu me régale envoie une photo de tes storie jvais te partager le sang 🦾",
+      "rating": 5
+    },
+    {
+      "kind": "note",
+      "name": "smkr55",
+      "text": "Livrer en 4 jour c’est niquel",
+      "rating": 5
+    },
+    {
+      "kind": "note",
+      "name": "elbousitodelavega",
+      "text": "Clean rien à dire ✌🏾",
+      "rating": 5
+    }
+  ],
+  "texts": {
+    "accueil": {
+      "logo": "OZEN SHOP",
+      "titre1": "OZEN",
+      "titre2": "SHOP",
+      "texte": "Streetwear, nouveautés et pièces rares, choisis un par un. Tu repères ta pièce, tu commandes sur Discord, et c’est réglé.",
+      "bouton1": "Voir la collection",
+      "bouton2": "Comment commander"
+    },
+    "vitrine": {
+      "titre": "La nouvelle collection est en vitrine.",
+      "texte": "Les dernières pièces arrivées, à commander avant qu’elles partent.",
+      "bouton": "Voir la collection"
+    },
+    "esprit": {
+      "texte": "Chaque pièce est choisie une par une. le stock est commander en fonction des demandes et de la mode actuel, le stock changent souvent. Livraison en main propre à ales et/ou envoie dans toute la france par vinted"
+    },
+    "collection": {
+      "titre": "La collection",
+      "texte": "Tout ce qui est disponible en ce moment. Choisis une catégorie, si besoin de plus de photos, tout se passe sur snap ! plus d'info en bas 🔽!"
+    },
+    "lookbook": {
+      "titre": "Lookbook",
+      "texte": "La collection en mouvement."
+    },
+    "etapes": {
+      "titre": "Comment commander",
+      "texte": "Pas de panier compliqué : tout se règle en quelques messages.",
+      "etape1titre": "Repère ta pièce",
+      "etape1texte": "Note le nom et la taille dans la collection. sur snap, ajoute \"norberdu30\"",
+      "etape2titre": "Écris nous",
+      "etape2texte": "Envoie-nous le nom de la pièce et ta taille en message sur snap",
+      "etape3titre": "PAIMENT",
+      "etape3texte": "en liquide si la livraison se fait en main propre, par carte si tu prend par vinted",
+      "etape4titre": "Récupère ta commande",
+      "etape4texte": "ta plus qu'a débaler ton colis et voilà, tu viens de faire des centaines d'euro déconomie !"
+    },
+    "affiche": {
+      "titre": "pour commander sur vinted",
+      "texte": "c'est juste en bas ! 🔽"
+    },
+    "commander": {
+      "titre": "pour commander sur vinted :",
+      "texte": "sur vinted vas dans rechercher, section membres et ajoute k4babshop, ensuite lance une discussion, envoie le nom de la pièce avec ta taille, ensuite on met l'article en vente, on peut négocier un prix dans la limite du raisonnable pour certains articles. le colis est envoyer le jour même ou le lendemain maximum.",
+      "attente": "Le lien du Discord sera bientôt ajouté ici.",
+      "infos1nom": "Où commander",
+      "infos1valeur": "k4bab shop sur vinted",
+      "infos2nom": "À envoyer",
+      "infos2valeur": "Nom de la pièce + taille",
+      "infos3nom": "Paiement",
+      "infos3valeur": "par n'importe quelle type",
+      "infos4nom": "Réception",
+      "infos4valeur": "Envoi par colis"
+    },
+    "avis": {
+      "titre": "Ils en parlent",
+      "texte": "Les vrais messages des clients, sur vinted et snap. envoyer nous un avis il serra poster la ;)"
+    },
+    "bas": {
+      "generique1role": "Une boutique",
+      "generique1nom": "tu peux aussi utiliser notre site pour vendre tes vêtemens ! on prend une part qu'on négocie",
+      "generique2role": "Nouveautés",
+      "generique2nom": "OZEN",
+      "generique3role": "Pièces rares et du moment",
+      "generique3nom": "c'est chez nous",
+      "generique4role": "qui repars gagnant ?",
+      "generique4nom": "toi et moi",
+      "copyright": "© 2026 OZEN SHOP",
+      "mentions": "Éditeur : OZEN SHOP, entreprise individuelle (micro-entreprise). Responsable de la publication : à compléter. SIREN : à compléter. Adresse : à compléter. Hébergeur : à compléter. Conditions générales de vente : à compléter avant toute vente. Ce site ne dépose aucun cookie."
+    }
+  },
+  "settings": {
+    "discord": "",
+    "video": ""
+  }
+}

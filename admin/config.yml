@@ -1,0 +1,414 @@
+# Page de gestion OZEN SHOP (Sveltia CMS)
+backend:
+  name: github
+  repo: kebabdubled/ozen-shop
+  branch: main
+site_url: https://ozen-shop.netlify.app
+media_folder: photos
+public_folder: /photos
+media_libraries:
+  all:
+    slugify_filename: true
+    transformations:
+      raster_image:
+        format: webp
+        quality: 85
+        width: 1600
+        height: 1600
+collections:
+- name: boutique
+  label: Boutique
+  files:
+  - name: shop
+    label: Vêtements, avis et textes du site
+    file: data/shop.json
+    format: json
+    fields:
+    - label: Vêtements
+      name: products
+      widget: list
+      add_to_top: true
+      summary: '{{fields.name}} · {{fields.price}} €'
+      fields:
+      - label: Nom
+        name: name
+        widget: string
+      - label: Prix (€)
+        name: price
+        widget: number
+        value_type: float
+        min: 0
+      - label: Ancien prix (€)
+        name: old
+        widget: number
+        value_type: float
+        min: 0
+        required: false
+        hint: 'Seulement pour une promo : il s’affiche barré à côté du prix.'
+      - label: Catégorie
+        name: cat
+        widget: select
+        default: classique
+        options:
+        - label: Nouveauté
+          value: nouveaute
+        - label: Promo
+          value: promo
+        - label: Pièce rare
+          value: rare
+        - label: Classique
+          value: classique
+      - label: Tailles
+        name: sizes
+        widget: string
+        required: false
+        hint: 'Séparées par des espaces, par exemple : S M L'
+      - label: Photo principale
+        name: photo
+        widget: image
+        required: false
+        hint: Celle qu’on voit sur le site.
+      - label: Autres photos
+        name: gallery
+        widget: list
+        required: false
+        max: 8
+        hint: Elles s’affichent quand on clique sur l’image du vêtement.
+        field:
+          label: Photo
+          name: image
+          widget: image
+      - label: Épuisé
+        name: out
+        widget: boolean
+        default: false
+        required: false
+      - label: id
+        name: id
+        widget: hidden
+        required: false
+      - label: kind
+        name: kind
+        widget: hidden
+        default: tee
+        required: false
+      - label: color
+        name: color
+        widget: hidden
+        default: '#f6efe6'
+        required: false
+      - label: bg
+        name: bg
+        widget: hidden
+        default: '#20363a'
+        required: false
+      - label: sample
+        name: sample
+        widget: hidden
+        default: false
+        required: false
+    - label: Avis clients
+      name: reviews
+      widget: list
+      summary: '{{fields.name}}'
+      fields:
+      - label: Type
+        name: kind
+        widget: select
+        default: note
+        options:
+        - label: Avis avec étoiles
+          value: note
+        - label: Message reçu (style conversation)
+          value: message
+      - label: Nom du client
+        name: name
+        widget: string
+      - label: Texte
+        name: text
+        widget: text
+        hint: Mot pour mot. Va à la ligne pour séparer deux messages.
+      - label: Étoiles (de 1 à 5)
+        name: rating
+        widget: number
+        value_type: int
+        min: 1
+        max: 5
+        default: 5
+        required: false
+        hint: Seulement pour les avis avec étoiles.
+    - label: Textes du site
+      name: texts
+      widget: object
+      collapsed: true
+      fields:
+      - label: Accueil (haut du site)
+        name: accueil
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Nom en haut à gauche
+          name: logo
+          widget: string
+          required: false
+        - label: Grand titre, ligne 1
+          name: titre1
+          widget: text
+          required: false
+        - label: Grand titre, ligne 2
+          name: titre2
+          widget: string
+          required: false
+        - label: Texte
+          name: texte
+          widget: text
+          required: false
+        - label: Bouton 1
+          name: bouton1
+          widget: string
+          required: false
+        - label: Bouton 2
+          name: bouton2
+          widget: string
+          required: false
+      - label: Vitrine (après le zoom)
+        name: vitrine
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Titre
+          name: titre
+          widget: string
+          required: false
+        - label: Texte
+          name: texte
+          widget: text
+          required: false
+        - label: Bouton
+          name: bouton
+          widget: string
+          required: false
+      - label: Grand texte qui s’allume
+        name: esprit
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Texte
+          name: texte
+          widget: text
+          required: false
+      - label: Collection
+        name: collection
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Titre
+          name: titre
+          widget: string
+          required: false
+        - label: Texte
+          name: texte
+          widget: text
+          required: false
+      - label: Lookbook
+        name: lookbook
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Titre
+          name: titre
+          widget: string
+          required: false
+        - label: Texte
+          name: texte
+          widget: text
+          required: false
+      - label: Comment commander (étapes)
+        name: etapes
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Titre
+          name: titre
+          widget: string
+          required: false
+        - label: Texte
+          name: texte
+          widget: text
+          required: false
+        - label: Étape 1, titre
+          name: etape1titre
+          widget: string
+          required: false
+        - label: Étape 1, texte
+          name: etape1texte
+          widget: text
+          required: false
+        - label: Étape 2, titre
+          name: etape2titre
+          widget: string
+          required: false
+        - label: Étape 2, texte
+          name: etape2texte
+          widget: text
+          required: false
+        - label: Étape 3, titre
+          name: etape3titre
+          widget: string
+          required: false
+        - label: Étape 3, texte
+          name: etape3texte
+          widget: text
+          required: false
+        - label: Étape 4, titre
+          name: etape4titre
+          widget: string
+          required: false
+        - label: Étape 4, texte
+          name: etape4texte
+          widget: text
+          required: false
+      - label: Affiche orange
+        name: affiche
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Titre
+          name: titre
+          widget: string
+          required: false
+        - label: Texte
+          name: texte
+          widget: text
+          required: false
+      - label: Commander
+        name: commander
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Titre
+          name: titre
+          widget: string
+          required: false
+        - label: Texte
+          name: texte
+          widget: text
+          required: false
+        - label: Message tant qu’il n’y a pas de lien Discord
+          name: attente
+          widget: string
+          required: false
+        - label: Encadré infos, ligne 1 (petit intitulé)
+          name: infos1nom
+          widget: string
+          required: false
+        - label: Encadré infos, ligne 1 (valeur)
+          name: infos1valeur
+          widget: string
+          required: false
+        - label: Encadré infos, ligne 2 (petit intitulé)
+          name: infos2nom
+          widget: string
+          required: false
+        - label: Encadré infos, ligne 2 (valeur)
+          name: infos2valeur
+          widget: string
+          required: false
+        - label: Encadré infos, ligne 3 (petit intitulé)
+          name: infos3nom
+          widget: string
+          required: false
+        - label: Encadré infos, ligne 3 (valeur)
+          name: infos3valeur
+          widget: string
+          required: false
+        - label: Encadré infos, ligne 4 (petit intitulé)
+          name: infos4nom
+          widget: string
+          required: false
+        - label: Encadré infos, ligne 4 (valeur)
+          name: infos4valeur
+          widget: string
+          required: false
+      - label: Avis clients
+        name: avis
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Titre
+          name: titre
+          widget: string
+          required: false
+        - label: Texte
+          name: texte
+          widget: text
+          required: false
+      - label: Bas de page
+        name: bas
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Générique, ligne 1 (petit texte)
+          name: generique1role
+          widget: string
+          required: false
+        - label: Générique, ligne 1 (grand texte)
+          name: generique1nom
+          widget: text
+          required: false
+        - label: Générique, ligne 2 (petit texte)
+          name: generique2role
+          widget: string
+          required: false
+        - label: Générique, ligne 2 (grand texte)
+          name: generique2nom
+          widget: string
+          required: false
+        - label: Générique, ligne 3 (petit texte)
+          name: generique3role
+          widget: string
+          required: false
+        - label: Générique, ligne 3 (grand texte)
+          name: generique3nom
+          widget: string
+          required: false
+        - label: Générique, ligne 4 (petit texte)
+          name: generique4role
+          widget: string
+          required: false
+        - label: Générique, ligne 4 (grand texte)
+          name: generique4nom
+          widget: string
+          required: false
+        - label: Copyright
+          name: copyright
+          widget: string
+          required: false
+        - label: Mentions légales
+          name: mentions
+          widget: text
+          required: false
+    - label: Réglages
+      name: settings
+      widget: object
+      collapsed: true
+      fields:
+      - label: Lien d’invitation Discord
+        name: discord
+        widget: string
+        required: false
+        hint: Commence par https://. Laisse vide si tu n’en as pas.
+      - label: Vidéo du lookbook (MP4, 15 Mo maximum)
+        name: video
+        widget: file
+        required: false
