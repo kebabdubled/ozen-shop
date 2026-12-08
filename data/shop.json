@@ -239,16 +239,16 @@
       "texte": "La collection en mouvement."
     },
     "etapes": {
-      "titre": "Comment commander",
-      "texte": "Pas de panier compliqué : tout se règle en quelques messages.",
-      "etape1titre": "Repère ta pièce",
-      "etape1texte": "Note le nom et la taille dans la collection. sur snap, ajoute \"norberdu30\"",
-      "etape2titre": "Écris nous",
-      "etape2texte": "Envoie-nous le nom de la pièce et ta taille en message sur snap",
-      "etape3titre": "PAIMENT",
-      "etape3texte": "en liquide si la livraison se fait en main propre, par carte si tu prend par vinted",
-      "etape4titre": "Récupère ta commande",
-      "etape4texte": "ta plus qu'a débaler ton colis et voilà, tu viens de faire des centaines d'euro déconomie !"
+      "titre": "",
+      "texte": "",
+      "etape1titre": "",
+      "etape1texte": "",
+      "etape2titre": "",
+      "etape2texte": "",
+      "etape3titre": "",
+      "etape3texte": "",
+      "etape4titre": "",
+      "etape4texte": ""
     },
     "affiche": {
       "titre": "pour commander sur vinted",
@@ -257,9 +257,9 @@
     "commander": {
       "titre": "pour commander sur vinted :",
       "texte": "sur vinted vas dans rechercher, section membres et ajoute k4babshop, ensuite lance une discussion, envoie le nom de la pièce avec ta taille, ensuite on met l'article en vente, on peut négocier un prix dans la limite du raisonnable pour certains articles. le colis est envoyer le jour même ou le lendemain maximum.",
-      "attente": "Le lien du Discord sera bientôt ajouté ici.",
+      "attente": "",
       "infos1nom": "Où commander",
-      "infos1valeur": "k4bab shop sur vinted",
+      "infos1valeur": "k4bab shop sur vinted/norberdu30 sur snap",
       "infos2nom": "À envoyer",
       "infos2valeur": "Nom de la pièce + taille",
       "infos3nom": "Paiement",
