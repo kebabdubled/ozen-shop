@@ -1,6 +1,95 @@
 {
   "products": [
     {
+      "name": "Bracelet channel",
+      "price": 30,
+      "old": null,
+      "cat": "classique",
+      "sizes": "",
+      "photo": "/photos/img_4124.webp",
+      "gallery": [
+        "/photos/img_4129.webp"
+      ],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
+      "name": "Airpod pro 2e génération",
+      "price": 35,
+      "old": null,
+      "cat": "classique",
+      "sizes": "",
+      "photo": "/photos/img_4155.webp",
+      "gallery": [
+        "/photos/img_4118.webp",
+        "/photos/img_4117.webp"
+      ],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
+      "name": "ceinture Burberry",
+      "price": 25,
+      "old": null,
+      "cat": "classique",
+      "sizes": "",
+      "photo": "/photos/o1cn01um8bay22hdpmleqx8_-2219492947151-0-cib.webp",
+      "gallery": [],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
+      "name": "t-shirt DIOR x STONE ISLAND",
+      "price": 30,
+      "old": null,
+      "cat": "classique",
+      "sizes": "M",
+      "photo": "/photos/o1cn01pdrgmm2ltuygln0dh_-2220626019694-0-cib.webp",
+      "gallery": [],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
+      "name": "Pull stone island",
+      "price": 55,
+      "old": null,
+      "cat": "classique",
+      "sizes": "L",
+      "photo": "/photos/ima_3e3ce035fbc561083d4df6621c5ebb0f.webp",
+      "gallery": [],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
+      "name": "t-shirt maison margiela",
+      "price": 30,
+      "old": null,
+      "cat": "classique",
+      "sizes": "s",
+      "photo": "/photos/o1cn012bi09k1rpkeovjftp_-2217003702160-0-cib.webp",
+      "gallery": [],
+      "out": false,
+      "kind": "tee",
+      "color": "#f6efe6",
+      "bg": "#20363a",
+      "sample": false
+    },
+    {
       "name": "chaussons louis vuitton",
       "price": 50,
       "old": null,
@@ -110,7 +199,7 @@
       "logo": "OZEN SHOP",
       "titre1": "OZEN",
       "titre2": "SHOP",
-      "texte": "Streetwear, nouveautés et pièces rares, choisis un par un. Tu repères ta pièce, tu commandes sur Discord, et c’est réglé.",
+      "texte": "Style du moment, Stretwear, trouvaille niches et pièces rares, choisis un par un. Tu repères ta pièce, tu commandes sur Snap, et c’est réglé.",
       "bouton1": "Voir la collection",
       "bouton2": "Comment commander"
     },
@@ -120,7 +209,7 @@
       "bouton": "Voir la collection"
     },
     "esprit": {
-      "texte": "Chaque pièce est choisie une par une. le stock est commander en fonction des demandes et de la mode actuel, le stock changent souvent. Livraison en main propre à ales et/ou envoie dans toute la france par vinted"
+      "texte": "Chaque pièce est choisie une par une. le stock est commander en fonction des demandes et de la mode actuel, le stock changent souvent. Livraison en main propre à ales et/ou envoie dans toute la france par vinted, sur la vitrine il y a les tailles disponibles marqué sur le produit"
     },
     "collection": {
       "titre": "La collection",
